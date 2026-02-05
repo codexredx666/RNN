@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data
+data/raw/*
+!data/.gitkeep
+data/processed/*
+*.pkl
+*.pickle
+
+# Models
+models/*.pt
+!models/.gitkeep
+
+# Results
+results/*
+!results/.gitkeep
+
+# Logs
+logs/*
+!logs/.gitkeep
+
+# Configuration
+config.local.yaml
+*.local.yaml
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+*.log
+*.out

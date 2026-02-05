@@ -1,0 +1,81 @@
+# Resume Classification RNN Project Configuration
+
+# Data Configuration
+data:
+  # Path to the dataset directory
+  data_dir: "data/raw"
+  # Path to processed data
+  processed_dir: "data/processed"
+  # Path to save vocabulary
+  vocab_path: "data/vocab.pkl"
+  # Dataset split ratios
+  train_ratio: 0.7
+  val_ratio: 0.15
+  test_ratio: 0.15
+  # Minimum word frequency for vocabulary
+  min_freq: 2
+  # Maximum sequence length
+  max_seq_len: 500
+
+# Model Configuration
+model:
+  # RNN type: 'lstm', 'gru', 'rnn'
+  rnn_type: "lstm"
+  # Embedding dimension
+  embed_dim: 128
+  # RNN hidden dimension
+  hidden_dim: 256
+  # Number of RNN layers
+  num_layers: 2
+  # Dropout rate
+  dropout: 0.3
+  # Bidirectional RNN
+  bidirectional: True
+  # Attention mechanism
+  use_attention: True
+  # Attention dimension
+  attention_dim: 128
+  # Number of classes
+  num_classes: -1  # Auto-detected from data
+
+# Training Configuration
+training:
+  # Batch size
+  batch_size: 32
+  # Number of epochs
+  num_epochs: 20
+  # Learning rate
+  learning_rate: 0.001
+  # Weight decay (L2 regularization)
+  weight_decay: 1e-5
+  # Gradient clipping max norm
+  clip_norm: 5.0
+  # Early stopping patience
+  early_stopping_patience: 5
+  # Device: 'cuda', 'cpu', 'auto'
+  device: "auto"
+  # Mixed precision training
+  use_amp: False
+
+# Logging Configuration
+logging:
+  # Log directory
+  log_dir: "logs"
+  # Log interval (batches)
+  log_interval: 10
+  # Save checkpoint interval (epochs)
+  save_interval: 1
+
+# Output Configuration
+output:
+  # Directory to save models
+  model_dir: "models"
+  # Directory to save results
+  results_dir: "results"
+
+# Inference Configuration
+inference:
+  # Confidence threshold for predictions
+  confidence_threshold: 0.5
+  # Maximum number of predictions to show
+  top_k: 5
